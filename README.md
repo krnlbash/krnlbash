@@ -86,20 +86,12 @@ I'm a BS Cybersecurity student at **Air University's National Cyber Security Aca
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=krnlbash&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=bb86fc&icon_color=8b5cf6&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=krnlbash&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=bb86fc&icon_color=8b5cf6&text_color=c9d1d9" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=krnlbash&hide_border=true&background=0d1117&stroke=30363d&ring=bb86fc&fire=8b5cf6&currStreakLabel=bb86fc&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" />
 
 <br/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krnlbash&layout=compact&count_private=true&hide_border=true&langs_count=8&bg_color=0d1117&title_color=bb86fc&text_color=c9d1d9" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=krnlbash&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=krnlbash&bg_color=0d1117&color=bb86fc&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%" />
 
 </div>
 
