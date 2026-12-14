@@ -86,7 +86,7 @@ I'm a BS Cybersecurity student at **Air University's National Cyber Security Aca
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=krnlbash&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=bb86fc&icon_color=8b5cf6&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=krnlbash&show_icons=true&count_private=true&hide_border=true&cache_seconds=1800&bg_color=0d1117&title_color=bb86fc&icon_color=8b5cf6&text_color=c9d1d9" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=krnlbash&hide_border=true&background=0d1117&stroke=30363d&ring=bb86fc&fire=8b5cf6&currStreakLabel=bb86fc&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" />
 
 <br/>
