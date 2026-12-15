@@ -19,12 +19,12 @@
 
 ### About Me
 
-I'm a BS Cybersecurity student at **Air University's National Cyber Security Academy (NCSA)**, Islamabad. I've been interested in the cyber side of modern air warfare since school — things like radar systems, air defence networks and avionics, and how an adversary would actually go about breaking them. DFIR is another area I'm into, mostly from the SOC side so far.
+I'm a BS Cybersecurity student at **Air University's National Cyber Security Academy (NCSA)**, Islamabad. I've been interested in the cyber side of modern air warfare since school: radar systems, air defence networks and avionics, and how an adversary would actually go about breaking them. DFIR is another area I'm into, mostly from the SOC side so far.
 
-- Currently working on **ICS/SCADA attack–defence tooling** and **low-level memory-safety labs**
-- Work across both **defensive and offensive security** — mostly blue-team / DFIR (about two-thirds of my time), with offensive tooling to back it up
+- Currently working on **ICS/SCADA attack/defence tooling** and **low-level memory-safety labs**
+- Work across both **defensive and offensive security**: mostly blue-team / DFIR (about two-thirds of my time), with offensive tooling to back it up
 - Also into **software & compiler security** and **information assurance**
-- The handle says it all — I like living close to the kernel
+- The handle says it all: I like living close to the kernel
 
 ---
 
@@ -67,18 +67,18 @@ I'm a BS Cybersecurity student at **Air University's National Cyber Security Aca
 </div>
 
 **More work**
-- [`tcm-noob-village-ctf-2026`](https://github.com/krnlbash/tcm-noob-village-ctf-2026) — write-ups from TCM Security's CTF @ DEF CON 2026 (Noob Village).
-- *Private research* — ongoing work in **software & compiler security** and **information assurance** (details under wraps for now).
+- [`tcm-noob-village-ctf-2026`](https://github.com/krnlbash/tcm-noob-village-ctf-2026): write-ups from TCM Security's CTF @ DEF CON 2026 (Noob Village).
+- *Private research*: ongoing work in **software & compiler security** and **information assurance** (details under wraps for now).
 
 ---
 
 ### Certifications
 
-- **ISC2 Certified in Cybersecurity (CC)** — Sep 2026
-- **Certified Cybersecurity Foundations (CORE)** — Hackviser, Aug 2026
-- **ISO/IEC 27001:2022 Information Security Associate™** — SkillFront, Aug 2026
-- **Certified Cyber Security Analyst (C3SA)** — CyberWarfare Labs, Oct 2026
-- **Certified Blue Team Fundamentals (BTF)** — CyberWarfare Labs, Oct 2026
+- **ISC2 Certified in Cybersecurity (CC)** (Sep 2026)
+- **Certified Cybersecurity Foundations (CORE)** (Hackviser, Aug 2026)
+- **ISO/IEC 27001:2022 Information Security Associate™** (SkillFront, Aug 2026)
+- **Certified Cyber Security Analyst (C3SA)** (CyberWarfare Labs, Oct 2026)
+- **Certified Blue Team Fundamentals (BTF)** (CyberWarfare Labs, Oct 2026)
 
 ---
 
