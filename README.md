@@ -52,7 +52,7 @@ I'm a BS Cybersecurity student at **Air University's National Cyber Security Aca
 <div align="center">
 
 <a href="https://github.com/krnlbash/stackflow-dsa-lab">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=krnlbash&repo=stackflow-dsa-lab&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&border_color=30363d" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=krnlbash&repo=stackflow-dsa-lab&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&border_color=30363d&v=2" />
 </a>
 <a href="https://github.com/krnlbash/ics-modbus-siege">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=krnlbash&repo=ics-modbus-siege&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&border_color=30363d" />
