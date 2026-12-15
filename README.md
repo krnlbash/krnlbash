@@ -10,7 +10,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=krnlbash&color=8b5cf6&style=flat&label=Profile+Views" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/krnlbash?label=Followers&style=flat&color=8b5cf6&labelColor=0d1117" alt="Followers" />
-<img src="https://img.shields.io/badge/Focus-Offensive%20%2B%20Defensive%20Security-6a0dad?style=flat&labelColor=0d1117" alt="Focus" />
+<img src="https://img.shields.io/badge/Focus-Defensive--leaning%20Purple%20Team-6a0dad?style=flat&labelColor=0d1117" alt="Focus" />
 
 </div>
 
@@ -21,8 +21,8 @@
 I'm a BS Cybersecurity student at **Air University's National Cyber Security Academy (NCSA)**, Islamabad. I've been interested in the cyber side of modern air warfare since school — things like radar systems, air defence networks and avionics, and how an adversary would actually go about breaking them. DFIR is another area I'm into, mostly from the SOC side so far.
 
 - 🔭 Currently working on **ICS/SCADA attack–defence tooling** and **low-level memory-safety labs**
-- 🧠 Researching **compiler-default security regressions** and **information-assurance controls**
-- 🛡️ Comfortable on both sides of the fence — offensive tooling *and* blue-team / DFIR
+- 🛡️ **Purple-team mindset** — mostly blue-team / DFIR (about two-thirds of my time), with offensive work to pressure-test the defence
+- 🧠 Also into **software & compiler security** and **information assurance**
 - ⚡ Fun fact: the handle says it all — I like living close to the kernel
 
 ---
@@ -67,8 +67,7 @@ I'm a BS Cybersecurity student at **Air University's National Cyber Security Aca
 
 **More work**
 - 🏴 [`tcm-noob-village-ctf-2026`](https://github.com/krnlbash/tcm-noob-village-ctf-2026) — write-ups from TCM Security's CTF @ DEF CON 2026 (Noob Village).
-- 🔬 *Information Assurance research (private)* — a compiler default that silently disables a security control, plus a CI "control canary" to catch it.
-- 🧩 *Array-bounds checks lost to Clang's flexible-array rule (private)* — reviewing ten decoder libraries for a quietly removed bounds check.
+- 🔬 *Private research* — ongoing work in **software & compiler security** and **information assurance** (details under wraps for now).
 
 ---
 
@@ -92,20 +91,6 @@ I'm a BS Cybersecurity student at **Air University's National Cyber Security Aca
 <br/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krnlbash&layout=compact&count_private=true&hide_border=true&langs_count=8&bg_color=0d1117&title_color=bb86fc&text_color=c9d1d9" />
-
-</div>
-
----
-
-<div align="center">
-
-<!-- SNAKE:START -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krnlbash/krnlbash/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krnlbash/krnlbash/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/krnlbash/krnlbash/output/github-snake.svg" width="100%" />
-</picture>
-<!-- SNAKE:END -->
 
 </div>
 
