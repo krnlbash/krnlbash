@@ -79,7 +79,8 @@ I'm a BS Cybersecurity student at **Air University's National Cyber Security Aca
 <img src="https://img.shields.io/badge/ISC2-Certified_in_Cybersecurity_(CC)-1f6feb?style=flat-square&logo=isc2&logoColor=white&labelColor=0d1117" alt="ISC2 Certified in Cybersecurity (CC)" /><br/>
 <img src="https://img.shields.io/badge/ISO%2FIEC_27001%3A2022-Information_Security_Associate-2563eb?style=flat-square&labelColor=0d1117" alt="ISO/IEC 27001:2022 Information Security Associate" /><br/>
 <img src="https://img.shields.io/badge/CyberWarfare_Labs-Certified_Cyber_Security_Analyst_(C3SA)-3b82f6?style=flat-square&labelColor=0d1117" alt="Certified Cyber Security Analyst (C3SA)" /><br/>
-<img src="https://img.shields.io/badge/CyberWarfare_Labs-Blue_Team_Fundamentals_(BTF)-3b82f6?style=flat-square&labelColor=0d1117" alt="Blue Team Fundamentals (BTF)" />
+<img src="https://img.shields.io/badge/CyberWarfare_Labs-Blue_Team_Fundamentals_(BTF)-3b82f6?style=flat-square&labelColor=0d1117" alt="Blue Team Fundamentals (BTF)" /><br/>
+<img src="https://img.shields.io/badge/Google_(Coursera)-Cybersecurity_Professional_Certificate-4285F4?style=flat-square&logo=google&logoColor=white&labelColor=0d1117" alt="Google Cybersecurity Professional Certificate (Coursera)" />
 
 </div>
 
