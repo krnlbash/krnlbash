@@ -1,8 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="krnlbash: Bashing the kernel, one shell at a time. Pixel art of an officer watching a radar scope">
+<img src="assets/banner.svg" width="100%" alt="krnlbash: Bashing the kernel, one shell at a time. Pixel art of an officer saluting a wall of security screens">
 
 BS Cybersecurity at Air University (NCSA), Islamabad. Mostly blue team and DFIR, with offensive tooling to back it up.
-
-The radar is there because that's where it started: air defence networks, avionics, and how an adversary would go about breaking them. Today that means ICS/SCADA security and low-level memory safety.
 
 #### Projects
 
