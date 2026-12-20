@@ -16,10 +16,10 @@ C, C++, Python, Java, JavaScript, Bash, Linux
 
 #### Certifications
 
-ISC2 Certified in Cybersecurity (CC)<br>
-ISO/IEC 27001:2022 Information Security Associate<br>
-CyberWarfare Labs C3SA and Blue Team Fundamentals<br>
-Google Cybersecurity Professional Certificate
+<img src="assets/certs/isc2.png" width="18" height="18" align="absmiddle" alt="ISC2 logo">&nbsp; ISC2 Certified in Cybersecurity (CC)<br>
+<img src="assets/certs/skillfront.png" width="18" height="18" align="absmiddle" alt="SkillFront logo">&nbsp; ISO/IEC 27001:2022 Information Security Associate<br>
+<img src="assets/certs/cyberwarfare-labs.png" width="18" height="18" align="absmiddle" alt="CyberWarfare Labs logo">&nbsp; CyberWarfare Labs C3SA and Blue Team Fundamentals<br>
+<img src="assets/certs/google.png" width="18" height="18" align="absmiddle" alt="Google logo">&nbsp; Google Cybersecurity Professional Certificate
 
 #### Contact
 
