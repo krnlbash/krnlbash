@@ -1,14 +1,85 @@
-<img src="assets/banner.svg" width="100%" alt="krnlbash: Bashing the kernel, one shell at a time. Pixel art of an officer saluting a wall of security screens">
+<img src="assets/terminal.svg" width="100%" alt="A terminal. whoami says krnlbash, Muhammad Abdullah Maaz. cat motto.txt says Bashing the kernel, one shell at a time. cat flag.txt says Permission denied.">
 
 I'm Muhammad Abdullah Maaz, a BS Cybersecurity student at Air University (NCSA), Islamabad. I'm mostly into blue team and DFIR. I'm still early in this, so most of what's here is me learning by building things and playing CTFs.
 
 #### Projects
 
-[flagsift](https://github.com/krnlbash/flagsift) · command line tool that takes a first look at a CTF challenge, still in alpha<br>
-[modbus-mirage](https://github.com/krnlbash/modbus-mirage) · Modbus TCP lab with a simulated PLC and two gateways that protect it<br>
-[stackflow-security-lab](https://github.com/krnlbash/stackflow-security-lab) · how common memory bugs work, in C++. Started as my data structures project<br>
-[skyshield-defence-network](https://github.com/krnlbash/skyshield-defence-network) · six site network in Cisco Packet Tracer with firewalls, IPsec and OSPF<br>
-[TCM Noob Village](https://github.com/krnlbash/tcm-noob-village-ctf-2026) and [TechBiz Academy](https://github.com/krnlbash/techbiz-academy-labs-writeups) · beginner CTF and lab writeups
+Click one to take a look.
+
+<details>
+<summary><a href="https://github.com/krnlbash/flagsift">flagsift</a> · command line tool that takes a first look at a CTF challenge, still in alpha</summary>
+<br>
+
+You give it a file and it tells you what it is, what stands out and where to start.
+
+<img src="https://raw.githubusercontent.com/krnlbash/flagsift/main/docs/demo.gif" width="100%" alt="flagsift looking at a few challenge files">
+
+</details>
+<details>
+<summary><a href="https://github.com/krnlbash/modbus-mirage">modbus-mirage</a> · Modbus TCP lab with a simulated PLC and two gateways that protect it</summary>
+<br>
+
+Modbus has no login, so I built a safe copy of the problem and then tried to defend it.
+
+```text
+client  ->  gateway  ->  simulated PLC
+
+level 1    no gateway, anyone can change the values
+level 2    the gateway blocks writes that aren't allowed
+level 3    it also locks out anyone who keeps poking around
+```
+
+</details>
+<details>
+<summary><a href="https://github.com/krnlbash/stackflow-security-lab">stackflow-security-lab</a> · how common memory bugs work, in C++. Started as my data structures project</summary>
+<br>
+
+Every bug runs twice with the same input, once broken and once fixed.
+
+<img src="https://raw.githubusercontent.com/krnlbash/stackflow-security-lab/main/docs/demo-attack.svg" width="100%" alt="One bug shown broken and fixed">
+
+</details>
+<details>
+<summary><a href="https://github.com/krnlbash/skyshield-defence-network">skyshield-defence-network</a> · six site network in Cisco Packet Tracer with firewalls, IPsec and OSPF</summary>
+<br>
+
+A network for a made-up air force. 22 of the 24 tests passed, and the two that didn't are written up too.
+
+<img src="https://raw.githubusercontent.com/krnlbash/skyshield-defence-network/main/docs/images/topology.png" width="100%" alt="The network topology in Packet Tracer">
+
+</details>
+<details>
+<summary><a href="https://github.com/krnlbash/tcm-noob-village-ctf-2026">TCM Noob Village</a> and <a href="https://github.com/krnlbash/techbiz-academy-labs-writeups">TechBiz Academy</a> · beginner CTF and lab writeups</summary>
+<br>
+
+18 challenges from the TCM Security CTF at DEF CON 2026, and the simulated practice labs from TechBiz Academy.
+
+</details>
+
+#### There's a flag on this page
+
+It looks like `krnl{...}` and it's a beginner one. Have a go, you'll want a computer for it.
+
+<details>
+<summary>Stuck?</summary>
+<br>
+
+1. The bytes under `hint.bin` say something.
+2. Once you've done what they say, look for the line that doesn't belong.
+3. If it ends with `=`, that's a clue too.
+
+</details>
+<details>
+<summary>Got it?</summary>
+<br>
+
+```bash
+echo -n 'krnl{your_answer}' | sha256sum | cut -c1-12
+```
+
+If that prints `7c3089e76e7f`, nice one. If you'd rather cheat, [flagsift](https://github.com/krnlbash/flagsift) finds it too.
+
+</details>
 
 #### Tools
 
