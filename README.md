@@ -1,18 +1,19 @@
 <img src="assets/banner.svg" width="100%" alt="krnlbash: Bashing the kernel, one shell at a time. Pixel art of an officer saluting a wall of security screens">
 
-BS Cybersecurity at Air University (NCSA), Islamabad. Mostly blue team and DFIR, with offensive tooling to back it up.
+I'm Muhammad Abdullah Maaz, a BS Cybersecurity student at Air University (NCSA), Islamabad. I'm mostly into blue team and DFIR. I'm still early in this, so most of what's here is me learning by building things and playing CTFs.
 
 #### Projects
 
-[modbus-mirage](https://github.com/krnlbash/modbus-mirage) · Modbus TCP attack toolkit, defensive gateways and a PLC simulator<br>
-[stackflow-security-lab](https://github.com/krnlbash/stackflow-security-lab) · buffer overflows and stack protectors in C++17<br>
-[wired2ai](https://github.com/krnlbash/wired2ai) · CTF triage with structured evidence<br>
-[TechBiz Academy](https://github.com/krnlbash/techbiz-academy-labs-writeups) and [TCM Noob Village](https://github.com/krnlbash/tcm-noob-village-ctf-2026) · write-ups
+[flagsift](https://github.com/krnlbash/flagsift) · command line tool that takes a first look at a CTF challenge, still in alpha<br>
+[modbus-mirage](https://github.com/krnlbash/modbus-mirage) · Modbus TCP lab with a simulated PLC and two gateways that protect it<br>
+[stackflow-security-lab](https://github.com/krnlbash/stackflow-security-lab) · how common memory bugs work, in C++. Started as my data structures project<br>
+[skyshield-defence-network](https://github.com/krnlbash/skyshield-defence-network) · six site network in Cisco Packet Tracer with firewalls, IPsec and OSPF<br>
+[TCM Noob Village](https://github.com/krnlbash/tcm-noob-village-ctf-2026) and [TechBiz Academy](https://github.com/krnlbash/techbiz-academy-labs-writeups) · beginner CTF and lab writeups
 
 #### Tools
 
-Splunk, Wazuh, Wireshark, MITRE ATT&CK, NIST IR process<br>
-C, C++, Python, Java, JavaScript, Bash, Linux
+Comfortable with C++ and Linux, still getting better at Python and Bash<br>
+Worked with Wireshark, Splunk, Wazuh, Cisco Packet Tracer, MITRE ATT&CK and the NIST IR process
 
 #### Certifications
 
