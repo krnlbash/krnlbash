@@ -58,7 +58,7 @@ A network for a made-up air force. 22 of the 24 tests passed, and the two that d
 
 #### There's a flag on this page
 
-It looks like `krnl{...}` and it's a beginner one. Have a go, you'll want a computer for it.
+It looks like `krnlbash{...}` and it's a beginner one. Have a go, you'll want a computer for it.
 
 <details>
 <summary>Stuck?</summary>
@@ -67,6 +67,7 @@ It looks like `krnl{...}` and it's a beginner one. Have a go, you'll want a comp
 1. The bytes under `hint.bin` say something.
 2. Once you've done what they say, look for the line that doesn't belong.
 3. If it ends with `=`, that's a clue too.
+4. Decoded it and it still looks like nonsense? You've seen that format on this page already.
 
 </details>
 <details>
@@ -74,10 +75,10 @@ It looks like `krnl{...}` and it's a beginner one. Have a go, you'll want a comp
 <br>
 
 ```bash
-echo -n 'krnl{your_answer}' | sha256sum | cut -c1-12
+echo -n 'krnlbash{your_answer}' | sha256sum | cut -c1-12
 ```
 
-If that prints `7c3089e76e7f`, nice one. If you'd rather cheat, [flagsift](https://github.com/krnlbash/flagsift) finds it too.
+If that prints `e5c99bf77622`, nice one. If you'd rather cheat, [flagsift](https://github.com/krnlbash/flagsift) finds it too.
 
 </details>
 
