@@ -1,6 +1,10 @@
 <img src="assets/terminal.svg" width="100%" alt="A terminal. whoami says krnlbash, Muhammad Abdullah Maaz. cat motto.txt says Bashing the kernel, one shell at a time. cat flag.txt says Permission denied.">
 
-I'm Muhammad Abdullah Maaz, a BS Cybersecurity student at Air University (NCSA), Islamabad. I'm mostly into blue team and DFIR. I'm still early in this, so most of what's here is me learning by building things and playing CTFs.
+Hi, I'm Muhammad Abdullah Maaz, a BS Cybersecurity student at Air University (NCSA), Islamabad. I'm mostly into blue team and DFIR.
+
+I learn by building things, breaking them on purpose and writing down what happened, including the parts that didn't work. Have a look around. There's a flag hidden on this page too.
+
+**Right now:** I found a gap in glibc's buffer overflow protection when programs are built with Clang. It's filed as [bug 35247](https://sourceware.org/bugzilla/show_bug.cgi?id=35247), and the patch I'm carrying forward from Adrian Ratiu's original work is waiting for review.
 
 #### Projects
 
@@ -43,9 +47,16 @@ Every bug runs twice with the same input, once broken and once fixed.
 <summary><a href="https://github.com/krnlbash/skyshield-defence-network">skyshield-defence-network</a> · six site network in Cisco Packet Tracer with firewalls, IPsec and OSPF</summary>
 <br>
 
-A network for a made-up air force. 22 of the 24 tests passed, and the two that didn't are written up too.
+A network for a made-up air force. All 39 live tests pass. Three failed at first, and how I fixed them is written up too.
 
 <img src="https://raw.githubusercontent.com/krnlbash/skyshield-defence-network/main/docs/images/topology.png" width="100%" alt="The network topology in Packet Tracer">
+
+</details>
+<details>
+<summary><a href="https://github.com/krnlbash/lib60870-fuzz">lib60870-fuzz</a> · fuzzing a power grid protocol parser</summary>
+<br>
+
+I went looking for a memory bug and didn't find one in 12.9 million runs. The harness is here anyway, along with a known bug that proves it's really looking.
 
 </details>
 <details>
