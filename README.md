@@ -4,7 +4,7 @@ Hi, I'm Muhammad Abdullah Maaz, a BS Cybersecurity student at Air University (NC
 
 I learn by building things, breaking them on purpose and writing down what happened, including the parts that didn't work. Have a look around. There's a flag hidden on this page too.
 
-**Right now:** I found a gap in glibc's buffer overflow protection when programs are built with Clang. It's filed as [bug 35247](https://sourceware.org/bugzilla/show_bug.cgi?id=35247), and the patch I'm carrying forward from Adrian Ratiu's original work is waiting for review.
+**Right now:** my fix for a gap in glibc's buffer overflow protection with Clang, built on Adrian Ratiu's original work, was merged for glibc 2.45. It's the first entry in my [open source contributions](https://github.com/krnlbash/open-source-contributions).
 
 #### Projects
 
